@@ -125,3 +125,8 @@ lxajh.top
 60.220.167.61
 live.spccmc.com
 112.27.5.218
+ali-m-l.cztv.com
+l.cztvcloud.com
+114.254.36.150
+hzcm-live.media.hugd.com
+dxtx.hntv.tv
