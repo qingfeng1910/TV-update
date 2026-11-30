@@ -130,3 +130,10 @@ l.cztvcloud.com
 114.254.36.150
 hzcm-live.media.hugd.com
 dxtx.hntv.tv
+198.204.228.26
+182.115.48.2
+44911.hlsplay.aodianyun.com
+110.72.84.47
+173.208.212.130
+sagrad.org
+204.12.221.218
