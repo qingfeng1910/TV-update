@@ -135,3 +135,6 @@ p2.vzan.com
 jwcdnqx.hebyun.com.cn
 106.115.27.176
 hbhyjq.ufyct.com
+ali-vl.cztv.com
+cm-wshls.homecdn.com
+lbds.us.ci
