@@ -145,3 +145,11 @@ v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com
 39.77.159.206
 47.103.64.145
 nn.7x9d.cn
+111.167.225.240
+m3u8channel-yj.yunxya.com
+hls.ningxiahuangheyun.com
+shangyan-livod-cdn.cmsrict.com
+153.0.171.163
+119.39.9.8
+stream5.jlntv.cn
+xjj1.716888.xyz
