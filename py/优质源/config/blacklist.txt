@@ -153,3 +153,5 @@ shangyan-livod-cdn.cmsrict.com
 119.39.9.8
 stream5.jlntv.cn
 xjj1.716888.xyz
+110.80.17.38
+223.78.65.165
